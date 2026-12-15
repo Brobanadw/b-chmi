@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trang web giới thiệu bản thân</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f2f7fb;
+      color: #263445;
+      line-height: 1.6;
+    }
+    header {
+      padding: 42px 18px;
+      text-align: center;
+      color: white;
+      background: linear-gradient(135deg, #527da8, #83b6bd);
+    }
+    header h1 { margin: 0 0 8px; font-size: 32px; }
+    header p { margin: 0; font-size: 17px; }
+    nav {
+      background: #345b7d;
+      padding: 12px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 13px;
+      font-weight: bold;
+    }
+    nav a:hover { text-decoration: underline; }
+    main {
+      width: min(900px, 92%);
+      margin: 26px auto;
+    }
+    section {
+      background: white;
+      padding: 23px;
+      margin-bottom: 20px;
+      border-radius: 14px;
+      box-shadow: 0 3px 12px rgba(35, 65, 90, 0.08);
+    }
+    h2 { color: #345f82; margin-top: 0; }
+    .intro {
+      display: flex;
+      gap: 22px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .avatar {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 14px;
+      background: #dceaf2;
+      border: 4px solid #e5f0f5;
+    }
+    ul { padding-left: 23px; }
+    li { margin: 7px 0; }
+    .media-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+    }
+    audio, video { width: 100%; margin-top: 8px; }
+    .link-list a {
+      color: #236b9b;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #53697a;
+      font-size: 14px;
+    }
+    @media (max-width: 520px) {
+      header h1 { font-size: 25px; }
+      nav a { display: inline-block; margin: 5px 8px; }
+      .avatar { width: 140px; height: 140px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>WELCOME TO MY WEBSITE</h1>
+    <p>Góc nhỏ giới thiệu về bản thân tôi</p>
+  </header>
+
+  <nav>
+    <a href="#gioithieu">Giới thiệu</a>
+    <a href="#sothich">Sở thích</a>
+    <a href="#media">Thư viện</a>
+    <a href="#lienket">Liên kết</a>
+  </nav>
+
+  <main>
+    <section id="gioithieu">
+      <h2>1. Giới thiệu bản thân</h2>
+      <div class="intro">
+        <div>
+          <p><strong>Họ và tên:</strong> Bạch Ngọc Trà My</p>
+          <p><strong>Ngày sinh:</strong> 21/11/2009 </p>
+          <p><strong>Lớp:</strong> 12C4</p>
+          <p><strong>Thông điệp:</strong> Luôn cố gắng học hỏi, sống tích cực và theo đuổi ước mơ.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sothich">
+      <h2>2. Sở thích, sở trường và dự định</h2>
+      <h3>Sở thích</h3>
+      <ul>
+        <li>Nghe nhạc và xem phim.</li>
+        <li>Đọc sách, khám phá những điều mới.</li>
+        <li>Đi du lịch và chụp ảnh.</li>
+      </ul>
+      <h3>Sở trường</h3>
+      <ul>
+        <li>Biết lắng nghe và hợp tác với mọi người.</li>
+        <li>Có tinh thần trách nhiệm trong học tập.</li>
+        <li>Thích sáng tạo và tìm hiểu công nghệ.</li>
+      </ul>
+      <h3>Dự định trong tương lai</h3>
+      <ul>
+        <li>Hoàn thành tốt chương trình lớp 12.</li>
+        <li>Đỗ vào trường đại học hoặc ngành học mình yêu thích.</li>
+        <li>Không ngừng học tập để phát triển bản thân.</li>
+      </ul>
+    </section>
+
+    <section id="media">
+      <h2>3. Hình ảnh, âm thanh và video yêu thích</h2>
+      <div class="media-grid">
+        <div>
+          <h3>Hình ảnh</h3>
+          <img class="avatar" style="width:100%;height:190px"
+               src="anh.jpg"
+               alt="Phong cảnh thiên nhiên">
+        </div>
+        <div>
+          <h3>Âm thanh</h3>
+          <audio controls>
+            <source src="nhac.mp3" type="audio/mpeg">
+            Trình duyệt không hỗ trợ phát âm thanh.
+          </audio>
+        </div>
+        <div>
+          <h3>Video</h3>
+          <video controls>
+            <source src="video.mp4" type="video/mp4">
+            Trình duyệt không hỗ trợ phát video.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section id="lienket">
+      <h2>4. Các trang web hữu ích</h2>
+      <ul class="link-list">
+        <li><a href="https://www.moet.gov.vn/" target="_blank" rel="noopener">Bộ Giáo dục và Đào tạo</a> – thông tin về giáo dục.</li>
+        <li><a href="https://www.khanacademy.org/" target="_blank" rel="noopener">Khan Academy</a> – tài liệu và bài học trực tuyến.</li>
+        <li><a href="https://www.microsoft.com/vi-vn/" target="_blank" rel="noopener">Microsoft</a> – tìm hiểu công nghệ và phần mềm.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 – Trang web giới thiệu bản thân | Cảm ơn bạn đã ghé thăm!</p>
+  </footer>
+</body>
+</html>
